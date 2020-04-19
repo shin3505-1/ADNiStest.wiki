@@ -3,7 +3,7 @@ Welcome to the ADNiStest wiki!
 markdown 方式の書き方：https://qiita.com/Minalinsky_1911/items/b684cfabe0f2fde0c67b
 
 
-__開発メンバ__
+__<開発メンバ>__
 
 | 名前 | 役割 |
 |:-----|------|
@@ -16,4 +16,3 @@ __開発メンバ__
 |塚本 駿| 姫のお世話|
 
 T.B.D.
-
